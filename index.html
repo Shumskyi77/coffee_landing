@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promyk — piekarnia i kawa na Kazimierzu</title>
+<meta name="description" content="Pieczemy od 5:00, otwieramy o 7:00. Bułki z pieca, kawa specialty i śniadania na Kazimierzu w Krakowie. ul. Józefa 12.">
+<meta name="theme-color" content="#F6E9D2">
+
+<!-- ============================================================
+     ✏️  META / PODGLĄD W SOCIALACH
+     Zmień og:image na własne zdjęcie (1200×630 px).
+     ============================================================ -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Promyk — piekarnia i kawa na Kazimierzu">
+<meta property="og:description" content="Pieczemy od 5:00, otwieramy o 7:00. Bułki z pieca, kawa specialty i śniadania w Krakowie.">
+<meta property="og:image" content="/assets/img/hero-cafe.jpg">
+<meta property="og:locale" content="pl_PL">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F6E9D2'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E8452B'/%3E%3Cg stroke='%23E8452B' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M24.5 7.5l-2 2M9.5 22.5l-2 2'/%3E%3C/g%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Narrow:wght@600;700&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Promyk. Piekarnia & Kawa",
+  "image": "/assets/img/hero-cafe.jpg",
+  "servesCuisine": ["Kawa", "Pieczywo", "Śniadania"],
+  "priceRange": "$$",
+  "telephone": "+48 12 345 67 89",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Józefa 12",
+    "postalCode": "31-056",
+    "addressLocality": "Kraków",
+    "addressCountry": "PL"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "07:00",
+    "closes": "15:00"
+  }, {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "Sunday",
+    "opens": "08:00",
+    "closes": "14:00"
+  }],
+  "sameAs": ["https://instagram.com/promyk.krakow", "https://facebook.com/promyk.krakow"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+<!-- ════════════════════════════════════════════════════════════
+     NAGŁÓWEK — pasek informacyjny + nawigacja
+     ════════════════════════════════════════════════════════════ -->
+<header class="head" id="gora">
+  <!-- ✏️ Pasek z godzinami i adresem -->
+  <div class="head__strip">
+    <p class="head__strip-item">
+      <svg class="ico" aria-hidden="true"><use href="#i-sun"></use></svg>
+      Pn–Sb <strong>7:00–15:00</strong> · Nd <strong>8:00–14:00</strong>
+    </p>
+    <p class="head__strip-item head__strip-item--mid">Pieczemy od 5:00</p>
+    <p class="head__strip-item">
+      <svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>
+      <a href="https://maps.google.com/?q=ul.+J%C3%B3zefa+12,+Kraków" target="_blank" rel="noopener">ul. Józefa 12, Kazimierz</a>
+    </p>
+  </div>
+
+  <div class="head__bar">
+    <a class="logo" href="#gora" aria-label="Promyk — strona główna">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><use href="#i-mark"></use></svg>
+      </span>
+      <span class="logo__text">
+        <span class="logo__name">Promyk</span>
+        <span class="logo__sub">piekarnia &amp; kawa</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Menu główne">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#piekarnia">Piekarnia</a></li>
+        <li><a href="#kawa">Kawa</a></li>
+        <li><a href="#o-nas">O nas</a></li>
+        <li><a href="#wizyta">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--sm btn--tomato head__cta" href="#menu">
+      Zamów z odbiorem
+      <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+    </a>
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Otwórz menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobilne (pełny ekran) -->
+<div class="sheet" id="mobile-menu" hidden>
+  <div class="sheet__top">
+    <span class="sheet__brand">
+      <span class="sheet__brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-mark"></use></svg></span>
+      Promyk
+    </span>
+    <button class="sheet__close" type="button" aria-label="Zamknij menu">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <nav aria-label="Menu mobilne">
+    <ul class="sheet__list">
+      <li><a href="#menu"><span>01</span>Menu</a></li>
+      <li><a href="#piekarnia"><span>02</span>Piekarnia</a></li>
+      <li><a href="#kawa"><span>03</span>Kawa</a></li>
+      <li><a href="#galeria"><span>04</span>Galeria</a></li>
+      <li><a href="#o-nas"><span>05</span>O nas</a></li>
+      <li><a href="#wizyta"><span>06</span>Kontakt</a></li>
+    </ul>
+  </nav>
+  <div class="sheet__foot">
+    <p class="mono">ul. Józefa 12 · Kazimierz</p>
+    <p class="mono">7:00–15:00, siedem dni w tygodniu</p>
+    <a class="btn btn--tomato" href="#menu">Zamów z odbiorem</a>
+  </div>
+</div>
+
+<main id="tresc">
+
+  <!-- ══════════════════════════════════════════════════════════
+       HERO — słońce wschodzi przy scrollu
+       ══════════════════════════════════════════════════════════ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__sun" aria-hidden="true">
+      <div class="sun">
+        <span class="sun__rays"></span>
+        <span class="sun__disc"></span>
+      </div>
+    </div>
+
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <p class="eyebrow reveal">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Kraków, Kazimierz — od 2019
+        </p>
+
+        <h1 class="hero__title reveal" id="hero-title">
+          <span class="line">Kawa.</span>
+          <span class="line">Bułka.</span>
+          <span class="line line--accent">
+            Słońce.
+            <svg class="underline" viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M4 16C52 4 96 20 150 9c44-9 92 4 146-3" />
+            </svg>
+          </span>
+        </h1>
+
+        <p class="hero__lead reveal">
+          Pieczemy od piątej rano, otwieramy o siódmej. Bułki z pieca, kawa od lokalnej
+          palarni i śniadania, po które wraca się w środę.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a class="btn btn--ink" href="#menu">
+            Zobacz menu
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+          <a class="link-arrow" href="#wizyta">
+            Jak do nas trafić
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+
+        <p class="hero__note mono reveal">Bez rezerwacji · z psem można · z laptopem też</p>
+      </div>
+
+      <div class="hero__media reveal">
+        <figure class="arch">
+          <img src="assets/img/hero-cafe.jpg" width="692" height="866" alt="Wnętrze Promyka — drewniane stoły i krzesła przy dużych oknach" fetchpriority="high">
+        </figure>
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="stamp__ring">
+            <defs><path id="stampPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <text><textPath href="#stampPath" startOffset="0" textLength="465" lengthAdjust="spacing">PROMYK · PIECZONE OD 2019 · KRAKÓW · </textPath></text>
+          </svg>
+          <span class="stamp__core">
+            <svg viewBox="0 0 40 40"><use href="#i-mark"></use></svg>
+          </span>
+        </div>
+        <p class="hero__tag">od 5:00<br><em>przy blasze</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PASMO ZE ZDJĘCIEM — pełny szerokości
+       ══════════════════════════════════════════════════════════ -->
+  <section class="band" aria-labelledby="band-title">
+    <img class="band__img" src="assets/img/cafe-2019.jpg" width="2000" height="1125" alt="Poranne wnętrze Promyka — duże okna, puste stoły, pierwsze światło dnia" loading="lazy">
+    <div class="band__scrim" aria-hidden="true"></div>
+    <div class="band__inner wrap">
+      <p class="script">prosto z pieca</p>
+      <h2 class="band__title" id="band-title">Pachnie,<br>zanim wejdziesz.</h2>
+      <p class="band__text">
+        Pierwsza blacha o 5:20, pierwsza kawa o 7:00. Okno uchylone, dopóki nie
+        sprzedamy wszystkich drożdżówek — najczęściej kończą się przed pierwszą.
+      </p>
+      <a class="btn btn--paper" href="#menu">
+        Co dziś upiekliśmy
+        <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Bilet / perforacja oddzielająca -->
+  <div class="ticket" aria-hidden="true">
+    <span class="mono">PROMYK</span><span class="ticket__dots"></span>
+    <span class="mono">KRAKÓW, UL. JÓZEFA 12</span><span class="ticket__dots"></span>
+    <span class="mono">7:00–15:00</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       CZTERY SKŁADNIKI — przypięte zdjęcie zmienia się przy scrollu
+       ══════════════════════════════════════════════════════════ -->
+  <section class="swap" id="piekarnia" aria-labelledby="swap-title">
+    <div class="wrap swap__grid">
+      <div class="swap__head">
+        <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot" aria-hidden="true"></span>Z pieca i z ekspresu</p>
+        <h2 class="swap__title" id="swap-title">Cztery rzeczy,<br>które robimy<br>codziennie.</h2>
+      </div>
+
+      <div class="swap__lines">
+        <!-- ✏️ Każda linia aktywuje zdjęcie o tej samej kolejności w .swap__frame -->
+        <article class="swap__item">
+          <h3>Bułka. Masło. Sól.</h3>
+          <p class="mono">Croissant z masłem · 12 zł</p>
+        </article>
+        <article class="swap__item">
+          <h3>Espresso. Mleko. Cynamon.</h3>
+          <p class="mono">Cynamonka i flat white · 29 zł</p>
+        </article>
+        <article class="swap__item">
+          <h3>Chleb. Pomidor. Oliwa.</h3>
+          <p class="mono">Kanapka z pieca · 24 zł</p>
+        </article>
+        <article class="swap__item">
+          <h3>Mak. Sezam. Cebula.</h3>
+          <p class="mono">Bajgiel z sezamem · 8 zł</p>
+        </article>
+      </div>
+
+      <div class="swap__media">
+        <figure class="swap__frame" id="swap-photo">
+          <img class="is-active" src="assets/img/croissant.jpg" width="800" height="640" alt="Croissant prosto z pieca" loading="lazy">
+          <img src="assets/img/latte.jpg" width="800" height="640" alt="Flat white z latte art" loading="lazy">
+          <img src="assets/img/sandwich.jpg" width="822" height="658" alt="Kanapka na chlebie na zakwasie" loading="lazy">
+          <img src="assets/img/bagel.jpg" width="800" height="640" alt="Bajgle z makiem i sezamem" loading="lazy">
+        </figure>
+        <p class="swap__caption mono">01 — 04 · wypieki z dnia</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       TRZY FILARY — karty z przerywaną ramką
+       ══════════════════════════════════════════════════════════ -->
+  <section class="trio" aria-labelledby="trio-title">
+    <div class="wrap">
+      <div class="trio__head">
+        <h2 class="trio__title" id="trio-title">Więcej niż<br>kawa na wynos.</h2>
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs><path id="badgePath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+            <text><textPath href="#badgePath" startOffset="0" textLength="477" lengthAdjust="spacing">SMAK NA KAŻDĄ PORĘ DNIA · OD 2019 · </textPath></text>
+          </svg>
+          <span class="badge__core">✺</span>
+        </div>
+      </div>
+
+      <div class="trio__grid">
+        <article class="card" id="kawa">
+          <div class="card__media">
+            <img src="assets/img/bread.jpg" width="1100" height="825" alt="Bochenek chleba na zakwasie na drewnianej desce" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Piekarnia</h3>
+            <p>
+              Bułki drożdżowe, chleb na zakwasie i drożdżówki z kruszonką. Wszystko
+              z rąk, nic z mrożonek. Nowa blacha o 7:10, 9:30 i 12:00.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media">
+            <img src="assets/img/bun.jpg" width="640" height="640" alt="Cynamonki prosto z blachy" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Kawa</h3>
+            <p>
+              Ziarna z palarni w Tarnowie, wypalane pod filtr i espresso.
+              Mleko roślinne bez dopłaty — nie pytaj, po prostu je dajemy.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media">
+            <img src="assets/img/sandwich.jpg" width="822" height="658" alt="Kanapka ze świeżymi warzywami na chlebie" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Śniadania</h3>
+            <p>
+              Jajka od sąsiada z Józefa, hummus, który robi Marta, i pomidory
+              z targu w piątek. Podajemy do 15:00 — zwykle kończą się szybciej.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       MENU — paragon z cenami
+       ══════════════════════════════════════════════════════════ -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="menu__head">
+        <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot" aria-hidden="true"></span>Menu</p>
+        <h2 class="menu__title" id="menu-title">Cennik z pieca.</h2>
+        <p class="menu__note">
+          Ceny w złotych, brutto. Karta zmienia się co kwartał — pytaj o to,
+          co wyszło dziś.
+        </p>
+      </div>
+
+      <div class="receipt">
+        <div class="receipt__top">
+          <span class="mono">PROMYK · PARAGON № 007</span>
+          <span class="mono">07.12.2026 · 07:12</span>
+        </div>
+
+        <div class="receipt__cols">
+          <!-- ✏️ KAWA -->
+          <div class="menu-col">
+            <h3 class="menu-col__title">Kawa</h3>
+            <ul class="menu-list">
+              <li><span>Espresso</span><i></i><b>9</b></li>
+              <li><span>Doppio</span><i></i><b>11</b></li>
+              <li><span>Flat white</span><i></i><b>15</b></li>
+              <li><span>Cappuccino</span><i></i><b>15</b></li>
+              <li><span>Latte</span><i></i><b>17</b></li>
+              <li><span>Filtr V60</span><i></i><b>18</b></li>
+              <li><span>Mocha</span><i></i><b>19</b></li>
+              <li><span>Matcha latte</span><i></i><b>19</b></li>
+            </ul>
+          </div>
+
+          <!-- ✏️ PIEKARNIA -->
+          <div class="menu-col">
+            <h3 class="menu-col__title">Piekarnia</h3>
+            <ul class="menu-list">
+              <li><span>Croissant</span><i></i><b>12</b></li>
+              <li><span>Croissant migdałowy</span><i></i><b>16</b></li>
+              <li><span>Drożdżówka z kruszonką</span><i></i><b>11</b></li>
+              <li><span>Cynamonka</span><i></i><b>14</b></li>
+              <li><span>Chleb na zakwasie</span><i></i><b>18</b></li>
+              <li><span>Bajgiel z sezamem</span><i></i><b>8</b></li>
+              <li><span>Bułka maślana</span><i></i><b>6</b></li>
+              <li><span>Ciastko dnia</span><i></i><b>10</b></li>
+            </ul>
+          </div>
+
+          <!-- ✏️ ŚNIADANIA -->
+          <div class="menu-col">
+            <h3 class="menu-col__title">Śniadania</h3>
+            <ul class="menu-list">
+              <li><span>Kanapka z szynką dojrzewającą</span><i></i><b>26</b></li>
+              <li><span>Bajgiel z jajkiem i boczkiem</span><i></i><b>28</b></li>
+              <li><span>Hummus, pomidor, oliwa</span><i></i><b>24</b></li>
+              <li><span>Twarożek z rzodkiewką</span><i></i><b>19</b></li>
+              <li><span>Owsianka z jabłkiem</span><i></i><b>18</b></li>
+              <li><span>Jajka na miękko, dwa</span><i></i><b>14</b></li>
+              <li><span>Granola z jogurtem</span><i></i><b>20</b></li>
+              <li><span>Dodatkowe pieczywo</span><i></i><b>6</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="receipt__foot">
+          <p class="mono">Dodatki: mleko roślinne 0 zł · syrop 3 zł · jajko 5 zł · dodatkowa bułka 6 zł</p>
+          <div class="receipt__actions">
+            <a class="btn btn--tomato" href="#wizyta">
+              Zamów z odbiorem
+              <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="#wizyta">Zarezerwuj stolik</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       GALERIA — polarydy
+       ══════════════════════════════════════════════════════════ -->
+  <section class="gallery" id="galeria" aria-labelledby="gallery-title">
+    <div class="wrap gallery__head">
+      <div>
+        <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot" aria-hidden="true"></span>Galeria</p>
+        <h2 class="gallery__title" id="gallery-title">Tak wygląda<br>nasz poranek.</h2>
+      </div>
+      <a class="link-arrow" href="https://instagram.com/promyk.krakow" target="_blank" rel="noopener">
+        @promyk.krakow
+        <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </a>
+    </div>
+
+    <div class="polaroids" role="list">
+      <figure class="polaroid" role="listitem">
+        <img src="assets/img/latte.jpg" width="800" height="640" alt="Flat white z latte art w filiżance" loading="lazy">
+        <figcaption>poranek, 7:12</figcaption>
+      </figure>
+      <figure class="polaroid" role="listitem">
+        <img src="assets/img/croissant.jpg" width="800" height="640" alt="Croissant na blasze" loading="lazy">
+        <figcaption>blacha nr 1</figcaption>
+      </figure>
+      <figure class="polaroid" role="listitem">
+        <img src="assets/img/counter.jpg" width="960" height="960" alt="Barista przelewa mleko do filiżanki przy ekspresie" loading="lazy">
+        <figcaption>Marta przy barze</figcaption>
+      </figure>
+      <figure class="polaroid" role="listitem">
+        <img src="assets/img/bun.jpg" width="640" height="640" alt="Cynamonka na talerzu" loading="lazy">
+        <figcaption>cynamonka</figcaption>
+      </figure>
+      <figure class="polaroid" role="listitem">
+        <img src="assets/img/people.jpg" width="900" height="900" alt="Para gości trzymających się za ręce przy stoliku z kawą" loading="lazy">
+        <figcaption>środa, 9:40</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       O NAS
+       ══════════════════════════════════════════════════════════ -->
+  <section class="story" id="o-nas" aria-labelledby="story-title">
+    <div class="wrap story__grid">
+      <div class="story__media">
+        <figure class="story__img">
+          <img src="assets/img/bagel.jpg" width="800" height="640" alt="Bajgle na drewnianej tacy" loading="lazy">
+          <figcaption class="script">od 2019</figcaption>
+        </figure>
+        <p class="story__lum" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><use href="#i-mark"></use></svg>
+        </p>
+      </div>
+
+      <div class="story__body">
+        <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot" aria-hidden="true"></span>O nas</p>
+        <h2 class="story__title" id="story-title">Zaczęło się<br>od jednej blachy.</h2>
+        <p class="story__text">
+          W 2019 roku Ola i Kuba wynajęli dwanaście metrów na Józefa i wstawili
+          piec. Blachę po blasze — dziś wychodzi z niego sto osiemdziesiąt bułek
+          dziennie.
+        </p>
+        <p class="story__text">
+          Nie mamy drugiej kawiarni i nie planujemy. Wolimy znać imię każdego,
+          kto przychodzi po bułkę.
+        </p>
+
+        <dl class="stats">
+          <div><dt>2019</dt><dd>pierwsza blacha</dd></div>
+          <div><dt>5:00</dt><dd>pobudka</dd></div>
+          <div><dt>12</dt><dd>miejsc w środku</dd></div>
+          <div><dt>180</dt><dd>bułek dziennie</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       KATERING + BON
+       ══════════════════════════════════════════════════════════ -->
+  <section class="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="events__head">
+        <h2 class="events__title" id="events-title">Kawa na twoje<br>spotkanie.</h2>
+        <p class="events__lead">
+          Wozimy termosy, bułki i drożdżówki tam, gdzie masz spotkanie.
+          Ty odbierasz uznanie — my pieczemy od piątej.
+        </p>
+      </div>
+
+      <div class="events__grid">
+        <article class="event">
+          <p class="mono event__kicker">01 — Katering</p>
+          <h3 class="event__title">Śniadanie dla zespołu</h3>
+          <p>
+            Od 15 osób. Termos kawy, bułki na ciepło, masło, dżem i cynamonki
+            zawijane w papier. Zamówienia do 17:00 dzień wcześniej.
+          </p>
+          <p class="mono event__price">od 32 zł / osoba</p>
+          <a class="link-arrow link-arrow--light" href="#wizyta">Zapytaj o wycenę <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+
+        <article class="event">
+          <p class="mono event__kicker">02 — Bon podarunkowy</p>
+          <h3 class="event__title">Podaruj komuś śniadanie</h3>
+          <p>
+            Bon na 50, 100 albo 200 zł. Papierowy, w kopercie z pieczęcią,
+            do odebrania przy barze albo wysyłamy pocztą.
+          </p>
+          <p class="mono event__price">50 / 100 / 200 zł</p>
+          <a class="link-arrow link-arrow--light" href="#wizyta">Chcę bon <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       WIZYTA — adres, godziny, formularz
+       ══════════════════════════════════════════════════════════ -->
+  <section class="visit" id="wizyta" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit__head">
+        <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot" aria-hidden="true"></span>Wizyta</p>
+        <h2 class="visit__title" id="visit-title">Wpadnij.<br>Jesteśmy tu.</h2>
+      </div>
+
+      <div class="visit__grid">
+        <div class="visit__card">
+          <h3 class="visit__label">Adres</h3>
+          <address>
+            ul. Józefa 12<br>
+            31-056 Kraków<br>
+            Kazimierz
+          </address>
+          <a class="link-arrow" href="https://maps.google.com/?q=ul.+J%C3%B3zefa+12,+Kraków" target="_blank" rel="noopener">
+            Otwórz w mapach
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+          <p class="mono visit__small">Trzy minuty od Placu Nowego.<br>Rowerem pod drzwiami.</p>
+        </div>
+
+        <div class="visit__card">
+          <h3 class="visit__label">Godziny</h3>
+          <ul class="hours">
+            <li><span>Poniedziałek — Piątek</span><b>7:00 — 15:00</b></li>
+            <li><span>Sobota</span><b>7:00 — 15:00</b></li>
+            <li><span>Niedziela</span><b>8:00 — 14:00</b></li>
+          </ul>
+          <p class="mono visit__small">Kuchnia do 14:30.<br>W święta — sprawdź na Instagramie.</p>
+        </div>
+
+        <div class="visit__card visit__card--form">
+          <h3 class="visit__label">Napisz do nas</h3>
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__row">
+              <label for="f-name">Imię</label>
+              <input id="f-name" name="name" type="text" autocomplete="given-name" placeholder="Ania" required aria-describedby="f-name-error">
+              <p class="form__error" id="f-name-error" data-error-for="f-name" hidden>Wpisz imię, żebyśmy wiedzieli, jak się zwracać.</p>
+            </div>
+            <div class="form__row">
+              <label for="f-email">E-mail</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="ania@przyklad.pl" required aria-describedby="f-email-error">
+              <p class="form__error" id="f-email-error" data-error-for="f-email" hidden>Ten adres nie wygląda dobrze — sprawdź go.</p>
+            </div>
+            <div class="form__row">
+              <label for="f-msg">Wiadomość</label>
+              <textarea id="f-msg" name="message" rows="3" placeholder="Katering na 25 osób, 14 grudnia…" required aria-describedby="f-msg-error"></textarea>
+              <p class="form__error" id="f-msg-error" data-error-for="f-msg" hidden>Napisz kilka słów — co, kiedy i dla ilu osób.</p>
+            </div>
+            <button class="btn btn--ink form__submit" type="submit">
+              <span>Wyślij wiadomość</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ════════════════════════════════════════════════════════════
+     STOPKA
+     ════════════════════════════════════════════════════════════ -->
+<footer class="foot">
+  <div class="wrap foot__top">
+    <div class="foot__brand">
+      <p class="script script--big">do zobaczenia o siódmej</p>
+      <p class="foot__claim">Piekarnia i kawa na Kazimierzu. Kraków, ul. Józefa 12.</p>
+      <a class="btn btn--paper" href="tel:+48123456789">+48 12 345 67 89</a>
+    </div>
+
+    <div class="foot__cols">
+      <div>
+        <h4 class="foot__h">Menu</h4>
+        <ul><li><a href="#menu">Kawa</a></li><li><a href="#menu">Piekarnia</a></li><li><a href="#menu">Śniadania</a></li><li><a href="#piekarnia">Wypieki dnia</a></li></ul>
+      </div>
+      <div>
+        <h4 class="foot__h">Kawiarnia</h4>
+        <ul><li><a href="#o-nas">O nas</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#wizyta">Katering</a></li><li><a href="#wizyta">Bon podarunkowy</a></li></ul>
+      </div>
+      <div>
+        <h4 class="foot__h">Social</h4>
+        <ul>
+          <li><a href="https://instagram.com/promyk.krakow" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://facebook.com/promyk.krakow" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="mailto:hej@promyk.pl">hej@promyk.pl</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap foot__mark" aria-hidden="true">
+    <svg viewBox="0 0 800 150" preserveAspectRatio="xMidYMid meet">
+      <text x="400" y="122" text-anchor="middle" class="foot__word">PROMYK</text>
+    </svg>
+  </div>
+
+  <div class="wrap foot__bottom">
+    <p class="mono">© <span data-year>2026</span> Promyk. Wszystkie bułki zastrzeżone.</p>
+    <p class="mono">
+      <a href="mailto:hej@promyk.pl?subject=Polityka%20prywatno%C5%9Bci">Polityka prywatności</a>
+      <span aria-hidden="true">·</span>
+      Szablon kawiarni — zmień wszystko w jednym miejscu
+    </p>
+    <a class="totop" href="#gora" aria-label="Wróć na górę">
+      <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+    </a>
+  </div>
+</footer>
+
+<!-- Mobilny pasek akcji -->
+<div class="dock">
+  <a class="dock__link" href="#menu">
+    <svg class="ico" aria-hidden="true"><use href="#i-list"></use></svg>
+    Menu
+  </a>
+  <a class="btn btn--tomato dock__cta" href="#menu">
+    Zamów z odbiorem
+    <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+  </a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     IKONY (SVG sprite) — możesz podmienić lub dodać własne
+     ════════════════════════════════════════════════════════════ -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-arrow" viewBox="0 0 24 24">
+    <path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24">
+    <path d="M12 21s7-6.1 7-11a7 7 0 10-14 0c0 4.9 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-list" viewBox="0 0 24 24">
+    <path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-mark" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="7.5" fill="currentColor"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+      <path d="M20 3v4.5M20 32.5V37M3 20h4.5M32.5 20H37M8 8l3.2 3.2M28.8 28.8L32 32M32 8l-3.2 3.2M11.2 28.8L8 32"/>
+    </g>
+  </symbol>
+</svg>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
