@@ -54,7 +54,7 @@
   --shadow-card: 0 34px 60px -46px rgba(35, 26, 21, .62), 0 2px 10px -6px rgba(35, 26, 21, .18);
   --shadow-lift: 0 24px 40px -28px rgba(35, 26, 21, .5);
   --ease: cubic-bezier(.22, 1, .36, 1);
-  --head-h: 116px;
+  --head-h: 76px;
 }
 
 /* ═══ MOTYWY ALTERNATYWNE ══════════════════════════════════════════
@@ -216,28 +216,12 @@ section[id], main > section { scroll-margin-top: calc(var(--head-h) + 1rem); }
   backdrop-filter: blur(6px);
   transition: background-color .3s ease, box-shadow .3s ease;
 }
-.head__strip {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto;
-  padding-block: .62rem;
-  font-family: var(--font-mono); font-size: .6875rem; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--ink-soft);
-  max-height: 60px; overflow: hidden;
-  transition: max-height .35s var(--ease), opacity .3s ease, padding .35s var(--ease);
-}
-.head__strip-item { display: inline-flex; align-items: center; gap: .5rem; }
-.head__strip-item strong { font-weight: 700; color: var(--ink); }
-.head__strip-item svg { width: 14px; height: 14px; color: var(--tomato); }
-.head__strip-item a { border-bottom: 1px solid transparent; }
-.head__strip-item a:hover { border-color: var(--line-strong); }
-
 .head__bar {
   display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem);
   width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto;
-  padding-bottom: 1rem;
+  padding-block: 1rem;
 }
 body.is-stuck .head { box-shadow: 0 1px 0 var(--line), 0 20px 34px -34px rgba(35, 26, 21, .6); background: color-mix(in srgb, var(--paper) 96%, transparent); }
-body.is-stuck .head__strip { max-height: 0; opacity: 0; padding-block: 0; }
 body.is-stuck .head__bar { padding-block: .68rem .78rem; }
 
 .logo { display: flex; align-items: center; gap: .7rem; }
@@ -949,7 +933,6 @@ body.is-stuck .head__bar { padding-block: .68rem .78rem; }
 
 @media (max-width: 860px) {
   :root { --head-h: 84px; }
-  .head__strip { display: none; }
   .head__bar { padding-block: .7rem .8rem; }
   .nav, .head__cta { display: none; }
   .burger { display: block; margin-left: auto; }
